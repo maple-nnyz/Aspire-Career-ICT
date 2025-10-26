@@ -1,0 +1,200 @@
+{
+  "meta":{ "set_code": "quiz_claude"},
+  "traits": ["proto","ops","debug","data","aesthetic","security","collab","product","cloud_arch","communication"],
+  "FC_MAP": {
+    "FC01": {
+      "1": "proto",
+      "2": "data",
+      "3": "ops",
+      "4": "collab"
+    },
+    "FC02": {
+      "1": "debug",
+      "2": "ops",
+      "3": "security",
+      "4": "product"
+    },
+    "FC03": {
+      "1": "communication",
+      "2": "cloud_arch",
+      "3": "data",
+      "4": "product"
+    },
+    "FC04": {
+      "1": "aesthetic",
+      "2": "debug",
+      "3": "proto",
+      "4": "ops"
+    },
+    "FC05": {
+      "1": "data",
+      "2": "ops",
+      "3": "security",
+      "4": "communication"
+    },
+    "FC06": {
+      "1": "proto",
+      "2": "collab",
+      "3": "data",
+      "4": "ops"
+    },
+    "FC07": {
+      "1": "security",
+      "2": "aesthetic",
+      "3": "cloud_arch",
+      "4": "product"
+    },
+    "FC08": {
+      "1": "ops",
+      "2": "collab",
+      "3": "product",
+      "4": "cloud_arch"
+    },
+    "FC09": {
+      "1": "communication",
+      "2": "proto",
+      "3": "debug",
+      "4": "data"
+    },
+    "FC10": {
+      "1": "proto",
+      "2": "debug",
+      "3": "collab",
+      "4": "aesthetic"
+    },
+    "FC11": {
+      "1": "proto",
+      "2": "security",
+      "3": "data",
+      "4": "cloud_arch"
+    },
+    "FC12": {
+      "1": "debug",
+      "2": "ops",
+      "3": "cloud_arch",
+      "4": "product"
+    },
+    "FC13": {
+      "1": "collab",
+      "2": "security",
+      "3": "communication",
+      "4": "proto"
+    },
+    "FC14": {
+      "1": "aesthetic",
+      "2": "debug",
+      "3": "product",
+      "4": "ops"
+    },
+    "FC15": {
+      "1": "proto",
+      "2": "data",
+      "3": "collab",
+      "4": "debug"
+    },
+    "FC16": {
+      "1": "data",
+      "2": "collab",
+      "3": "proto",
+      "4": "ops"
+    },
+    "FC17": {
+      "1": "product",
+      "2": "debug",
+      "3": "aesthetic",
+      "4": "collab"
+    },
+    "FC18": {
+      "1": "cloud_arch",
+      "2": "security",
+      "3": "collab",
+      "4": "data"
+    },
+    "FC19": {
+      "1": "communication",
+      "2": "ops",
+      "3": "product",
+      "4": "proto"
+    },
+    "FC20": {
+      "1": "proto",
+      "2": "data",
+      "3": "collab",
+      "4": "debug"
+    },
+    "FC21": {
+      "1": "product",
+      "2": "cloud_arch",
+      "3": "security",
+      "4": "proto"
+    },
+    "FC22": {
+      "1": "data",
+      "2": "debug",
+      "3": "ops",
+      "4": "collab"
+    },
+    "FC23": {
+      "1": "aesthetic",
+      "2": "product",
+      "3": "debug",
+      "4": "proto"
+    },
+    "FC24": {
+      "1": "data",
+      "2": "product",
+      "3": "security",
+      "4": "aesthetic"
+    },
+    "FC25": {
+      "1": "collab",
+      "2": "cloud_arch",
+      "3": "ops",
+      "4": "proto"
+    },
+    "FC26": {
+      "1": "communication",
+      "2": "data",
+      "3": "cloud_arch",
+      "4": "proto"
+    },
+    "FC27": {
+      "1": "debug",
+      "2": "aesthetic",
+      "3": "ops",
+      "4": "data"
+    },
+    "FC28": {
+      "1": "proto",
+      "2": "data",
+      "3": "collab",
+      "4": "security"
+    }
+  },
+  "LI_MAP": {
+    "LI01": ["proto", 1],
+    "LI02": ["ops", 1],
+    "LI03": ["debug", 1],
+    "LI04": ["data", 1],
+    "LI05": ["aesthetic", 1],
+    "LI06": ["security", 1],
+    "LI07": ["collab", 1],
+    "LI08": ["product", 1],
+    "LI09": ["cloud_arch", 1],
+    "LI10": ["communication", 1]
+  },
+  "SJT_MAP": {
+    "SJT01": {
+      "1": "security",
+      "2": "debug",
+      "3": "data",
+      "4": "aesthetic"
+    },
+    "SJT02": {
+      "1": "collab",
+      "2": "proto",
+      "3": "cloud_arch",
+      "4": "data"
+    }
+  }
+}
